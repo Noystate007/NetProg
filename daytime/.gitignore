@@ -1,0 +1,32 @@
+# Объектные файлы
+*.o
+
+# Исполняемые файлы
+daytime_client
+
+# Файлы сборки
+*.a
+*.so
+*.so.*
+
+# Отладочная информация
+*.dSYM/
+
+# IDE файлы
+.vscode/
+.idea/
+
+# Временные файлы
+*.swp
+*.swo
+*~
+
+# Зависимости CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Бинарные директории
+build/
+dist/
